@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
+  "version": "1.4.0",
   "url": "https://flightsim.to/addon/119726/aeroglass-nav",
-  "notes_en": "New SID/STAR/Approach procedures from MSFS 2024, VNAV zoom modes and export folder selector.",
-  "notes_it": "Nuove procedure SID/STAR/Approach da MSFS 2024, zoom VNAV e scelta cartella esportazione .PLN."
+  "notes_en": "New Flight Strip / Mini-FMA HUD (F5), smoother moving map with layer throttling, 3-min Free Map auto-return to North Up, radar-green VATSIM traffic, Dispatch Briefing, multi-format export (.PLN/.FPL/.RTE/.FLP/.FMS), Green Banana arc, and FAA d-TPP / ChartFox charts.",
+  "notes_it": "Nuovo HUD Flight Strip / Mini-FMA (F5), mappa più fluida con throttling dei layer, ritorno automatico a Nord Su dopo 3 min in Mappa Libera, traffico VATSIM verde radar, Dispatch Briefing, export multi-formato (.PLN/.FPL/.RTE/.FLP/.FMS), arco Green Banana e carte FAA d-TPP / ChartFox."
 }
 
 
