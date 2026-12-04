@@ -1,8 +1,6 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "url": "https://flightsim.to/addon/119726/aeroglass-nav",
-  "notes_en": "New Flight Strip / Mini-FMA HUD (F5), smoother moving map with layer throttling, 3-min Free Map auto-return to North Up, radar-green VATSIM traffic, Dispatch Briefing, multi-format export (.PLN/.FPL/.RTE/.FLP/.FMS), Green Banana arc, and FAA d-TPP / ChartFox charts.",
-  "notes_it": "Nuovo HUD Flight Strip / Mini-FMA (F5), mappa più fluida con throttling dei layer, ritorno automatico a Nord Su dopo 3 min in Mappa Libera, traffico VATSIM verde radar, Dispatch Briefing, export multi-formato (.PLN/.FPL/.RTE/.FLP/.FMS), arco Green Banana e carte FAA d-TPP / ChartFox."
+  "notes_en": "MSFS 2024 In-Game Toolbar Panel, Radio RMP keypad, CAS Advisory Ribbon, GSX Pro panel (F6), Fuzzy Feature Finder (Ctrl+K), ALS Rabbit Lights, Live Stand Occupancy, Luminous Trail, and fixed PMDG .RTE export.",
+  "notes_it": "Pannello Toolbar In-Game MSFS 2024, pannello Radio RMP, barra CAS Advisory, pannello GSX Pro (F6), Ricerca Fuzzy Funzioni (Ctrl+K), luci ALS Rabbit, piazzole occupate live, scia luminosa e fix export PMDG .RTE."
 }
-
-
