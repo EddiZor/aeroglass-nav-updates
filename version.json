@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "url": "https://flightsim.to/addon/119726/aeroglass-nav",
-  "notes_en": "MSFS 2024 In-Game Toolbar Panel, Radio RMP keypad, CAS Advisory Ribbon, GSX Pro panel (F6), Fuzzy Feature Finder (Ctrl+K), ALS Rabbit Lights, Live Stand Occupancy, Luminous Trail, and fixed PMDG .RTE export.",
-  "notes_it": "Pannello Toolbar In-Game MSFS 2024, pannello Radio RMP, barra CAS Advisory, pannello GSX Pro (F6), Ricerca Fuzzy Funzioni (Ctrl+K), luci ALS Rabbit, piazzole occupate live, scia luminosa e fix export PMDG .RTE."
+  "notes_en": "Added MSFS 2020 & MSFS 2024 (Store/Steam) Community folder detection with multi-simulator selector for the In-Game Toolbar Panel, plus anonymous usage statistics (opt-out) and stability fixes.",
+  "notes_it": "Aggiunto il rilevamento automatico delle cartelle Community di MSFS 2020 e MSFS 2024 (Store/Steam) con selettore multi-simulatore per il Pannello Toolbar in-game, statistiche d'uso anonime (disattivabili) e miglioramenti di stabilità."
 }
